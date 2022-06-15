@@ -1,10 +1,7 @@
  # Trabajo de Desarrollo continuo de software
 ## Autor
 --- Jackson Giler
-```
-{
-  "firstName": "John",
-  "lastName": "Smith",
-  "age": 25
-}
-```
+| Syntax | Description |
+| ----------- | ----------- |
+| Header | Title |
+| Paragraph | Text |
