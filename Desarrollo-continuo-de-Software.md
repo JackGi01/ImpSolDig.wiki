@@ -1,3 +1,3 @@
  # Trabajo de Desarrollo continuo de software
 ## Autor
->Jackson Giler
+1. Jackson Giler
