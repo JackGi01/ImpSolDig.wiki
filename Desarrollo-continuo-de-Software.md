@@ -1,0 +1,1 @@
+ resumen del documento mencionado con anterioridad. Para la wiki debe usar formato Markdown
