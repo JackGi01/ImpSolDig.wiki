@@ -1,6 +1,14 @@
  # Trabajo de Desarrollo continuo de software
 ## Autor
 --- Jackson Giler
-Here's a sentence with a footnote. [^1]
+<html>
+<body>
+<!--StartFragment-->
 
-[^1]: This is the footnote.
+- [x] Write the press release- [ ] Update the website- [ ] Contact the media
+--
+
+
+<!--EndFragment-->
+</body>
+</html>
