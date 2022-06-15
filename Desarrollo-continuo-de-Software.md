@@ -1,1 +1,3 @@
- resumen del documento mencionado con anterioridad. Para la wiki debe usar formato Markdown
+ # Trabajo de Desarrollo continuo de software
+## Autor
+### Jackson Giler
