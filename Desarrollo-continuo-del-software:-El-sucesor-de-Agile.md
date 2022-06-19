@@ -1,7 +1,8 @@
  # Resumen: Desarrollo continuo del software
 ## Autor: Jackson Giler
 
-~~The world is flat.~~ 
+term
+: definition
 
 A lo largo del tiempo diferentes empresas de software han intentado mejorar sus productos mediante la adopción de nuevos enfoques que permitan mejorar su flexibilidad y productividad, las metodologías del despliegue continuo (CD, del inglés Continuous Deployment) ha permitido que aquellas empresas de tecnologías aceleren sus procesos para desarrollar productos y cambiar las relaciones con sus clientes. El proceso que se ha venido dando desde el principio es el de un sistema de línea de montaje de fabricación de productos, el cual las empresas lanzaban nuevas versiones de software cada cierto periodo de tiempo correspondiente de 1 a 3 años, denominándose este tipo de enfoques como “cascada” donde cada etapa fluía hacia la siguiente, buscando reducir el riesgo al confirmar el acuerdo en las diferentes partes.
 
