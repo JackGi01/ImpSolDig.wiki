@@ -26,5 +26,6 @@ Con esta implementación se vieron beneficios al momento de poder responder los 
 El despliegue de las nuevas metodologías implementadas en la industria del software ha permitido pensar en un método mucho más eficaz para el desarrollo y así lograr los objetivos que se proponen las industrias tecnológicas, donde su implementación en los diferentes tipos de empresas pequeñas y grandes permitirán adoptar técnicas más flexibles y desarrollar productos constantemente.
 
 **Referencia bibliográfica**
+
 Molina Montero, B., Vite Cevallos, H., & Dávila Cuesta, J. (2018). Metologías ágiles frente a las tradicionales en el proceso de desarrollo de software. Espirales Revista Multidisciplinaria de Investigación, June, 114–121. https://doi.org/10.31876/re.v2i17.269
 
