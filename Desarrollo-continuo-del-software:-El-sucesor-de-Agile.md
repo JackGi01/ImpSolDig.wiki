@@ -1,21 +1,18 @@
  # Resumen: Desarrollo continuo del software
 ## Autor: Jackson Giler
 
-- [x] Write the press release
-- [ ] Update the website
-- [ ] Contact the media
 
 A lo largo del tiempo diferentes empresas de software han intentado mejorar sus productos mediante la adopción de nuevos enfoques que permitan mejorar su flexibilidad y productividad, las metodologías del despliegue continuo (CD, del inglés Continuous Deployment) ha permitido que aquellas empresas de tecnologías aceleren sus procesos para desarrollar productos y cambiar las relaciones con sus clientes. El proceso que se ha venido dando desde el principio es el de un sistema de línea de montaje de fabricación de productos, el cual las empresas lanzaban nuevas versiones de software cada cierto periodo de tiempo correspondiente de 1 a 3 años, denominándose este tipo de enfoques como “cascada” donde cada etapa fluía hacia la siguiente, buscando reducir el riesgo al confirmar el acuerdo en las diferentes partes.
 
 Conforme se disparó la demanda de nuevos softwares a partir de las décadas de 1990 por la gran disponibilidad de computadoras personales, se comenzó a buscar nuevos procesos de producción que respondieran a ese comportamiento cambiante y a las necesidades de los clientes, a partir del año 2001 un grupo de desarrolladores codificó un nuevo enfoque al que llamarían Agile, dónde ubicaba al cliente en el centro del desarrollo de los productos priorizando los siguientes puntos:
 
-**Individuos e interacciones** sobre procesos y herramientas
+- [x] **Individuos e interacciones** sobre procesos y herramientas
 
-**Software de trabajo** independientemente de una amplia documentación
+- [x] **Software de trabajo** independientemente de una amplia documentación
 
-**Colaboración con el cliente** sobre la negociación del contrato
+- [x] **Colaboración con el cliente** sobre la negociación del contrato
 
-**Responder al cambio** sobre el siguiente plan
+- [x] **Responder al cambio** sobre el siguiente plan
 
 Entre los diferentes métodos que incluía este nuevo enfoque se encontraba Scrum, Extreme Programming y Kanban, caracterizándose por ser rápidos y flexibles, adoptando una comunicación cara a cara, la rápida creación de prototipos y una alineación entre el trabajo de los desarrolladores y las necesidades de los clientes. La creación de herramientas de flujo de trabajo colaborativo de desarrollo de software facilitó los lanzamientos continuos, donde se enfatizó en una mayor automatización al desarrollo e implementación de software.
 
