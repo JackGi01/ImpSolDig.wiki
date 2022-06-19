@@ -27,5 +27,5 @@ El despliegue de las nuevas metodologías implementadas en la industria del soft
 
 **Referencia bibliográfica**
 
-Molina Montero, B., Vite Cevallos, H., & Dávila Cuesta, J. (2018). Metologías ágiles frente a las tradicionales en el proceso de desarrollo de software. Espirales Revista Multidisciplinaria de Investigación, June, 114–121. https://doi.org/10.31876/re.v2i17.269
+Molina Montero, B., Vite Cevallos, H., & Dávila Cuesta, J. (2018). Metodologías ágiles frente a las tradicionales en el proceso de desarrollo de software. *Espirales Revista Multidisciplinaria de Investigación*, June, 114–121. https://doi.org/10.31876/re.v2i17.269
 
